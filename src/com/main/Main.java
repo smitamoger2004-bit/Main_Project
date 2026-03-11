@@ -4,6 +4,6 @@ public class Main {
 
 	void print()
 	{
-		System.out.println("adding print method");
+		System.out.println("adding print a method");
 	}
 }
